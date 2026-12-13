@@ -1,0 +1,10 @@
+{
+  "id": "impaling",
+  "name": "Impaling",
+  "version": "${version}",
+  "main": "xyz.thairealms.impaling.Impaling",
+  "url": "https://github.com/thairealms/Impaling",
+  "authors": [
+    "Impaling"
+  ]
+}
